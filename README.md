@@ -1,45 +1,53 @@
-# Basic Network Sniffer
+Phishing Awareness Training Website
+📌 Project Overview
 
-## Project Description
-This project is a Basic Network Sniffer developed using Python and Scapy. It captures network packets and displays important packet details.
+The Phishing Awareness Training Website is an educational web application designed to help users understand phishing attacks and learn how to stay safe online. It provides information, examples, prevention tips, and an interactive quiz to test the user's knowledge.
 
-## Features
-- Capture live network packets
-- Display Source IP Address
-- Display Destination IP Address
-- Display TCP, UDP and ICMP Protocols
-- Display Source and Destination Ports
-- Automatically stops after capturing 20 packets
+✨ Features
 
-## Technologies Used
-- Python 3
-- Scapy
-- Npcap
+- Home Page
+- About Phishing
+- Types of Phishing
+- Fake vs Genuine Website & Email
+- Prevention Tips
+- Interactive Quiz
+- Certificate of Completion
+- Responsive Design using Bootstrap 5
 
-## Installation
+🛠️ Technologies Used
 
-Install Scapy:
+- HTML5
+- CSS3
+- Bootstrap 5
+- JavaScript
 
-pip install scapy
+📂 Project Structure
 
-Install Npcap from:
-https://npcap.com/
+```
+index.html
+about.html
+types.html
+website.html
+tips.html
+quiz.html
+certificate.html
+style.css
+script.js
+images/
+```
+How to Run
 
-## Run
+1. Download or clone the repository.
+2. Open `index.html` in any modern web browser.
+3. Navigate through the training module and complete the quiz.
 
-python network_sniffer.py
+🎯 Objective
 
-## Output
+To spread awareness about phishing attacks and educate users on identifying and preventing phishing scams through an interactive online learning experience.
 
-The program displays:
+👩‍💻 Developed By
 
-- Packet Number
-- Source IP
-- Destination IP
-- Protocol
-- Source Port
-- Destination Port
+**Keya Dutta**
+Internship
 
-## Author
-
-Keya Dutta
+CodeAlpha – Cyber Security Internship

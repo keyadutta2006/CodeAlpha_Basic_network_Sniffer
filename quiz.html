@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Phishing Awareness Quiz</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Phishing Awareness Quiz</h1>
+        <p>Test your cybersecurity knowledge.</p>
+    </header>
+
+    <div class="container">
+        <form id="quizForm">
+            <div class="card shadow p-4 mb-4">
+                <h4>1. What is phishing?</h4>
+                <div class="form-check">
+                    <input type="radio" name="q1" id="q1a" value="1">
+                    <label class="form-check-label" for="q1a">A cyber attack to steal personal information</label>
+                </div>
+
+                <div class="form-check">
+                    <input type="radio" name="q1" id="q1b" value="1">
+                    <label class="form-check-label" for="q1b">A computer game</label>
+                </div>
+
+                <div class="form-check">
+                    <input type="radio" name="q1" id="q1c" value="0">
+                    <label class="form-check-label" for="q1c">A programming language</label>
+                </div>
+            </div>
+
+            <div class="card shadow p-4 mb-4">
+                <h4>2. Which one is a phishing method?</h4>
+                <div class="form-check">
+                    <input type="radio" name="q2" id="q2a" value="0">
+                    <label class="form-check-label" for="q2a">Printing</label>
+                </div>
+
+                <div class="form-check">
+                    <input type="radio" name="q2" id="q2b" value="1">
+                    <label class="form-check-label" for="q2b">Fake Email</label>
+                </div>
+
+                <div class="form-check">
+                    <input type="radio" name="q2" id="q2c" value="0">
+                    <label class="form-check-label" for="q2c">Bluetooth</label>
+                </div>
+            </div>
+
+            <div class="card shadow p-4 mb-4">
+                <h4>3. Before entering your password, you should...</h4>
+                <div class="form-check">
+                    <input type="radio" name="q3" id="q3a" value="1">
+                    <label class="form-check-label" for="q3a">Check the website URL</label>
+                </div>
+
+                <div class="form-check">
+                    <input type="radio" name="q3" id="q3b" value="0">
+                    <label class="form-check-label" for="q3b">Ignore the website address</label>
+                </div>
+
+                <div class="form-check">
+                    <input type="radio" name="q3" id="q3c" value="0">
+                    <label class="form-check-label" for="q3c">Trust every website</label>
+                </div>
+            </div>
+
+            <div class="card shadow p-4 mb-4">
+                <h4>4. Should you share your OTP?</h4>
+                <div class="form-check">
+                    <input type="radio" name="q4" id="q4a" value="0">
+                    <label class="form-check-label" for="q4a">Yes</label>
+                </div>
+
+                <div class="form-check">
+                    <input type="radio" name="q4" id="q4b" value="1">
+                    <label class="form-check-label" for="q4b">No</label>
+                </div>
+
+                <div class="form-check">
+                    <input type="radio" name="q4" id="q4c" value="0">
+                    <label class="form-check-label" for="q4c">Sometimes</label>
+                </div>
+            </div>
+
+            <div class="card shadow p-4 mb-4">
+                <h4>5. Which is the safest action?</h4>
+                <div class="form-check">
+                    <input type="radio" name="q5" id="q5a" value="1">
+                    <label class="form-check-label" for="q5a">Verify the sender before clicking links</label>
+                </div>
+
+                <div class="form-check">
+                    <input type="radio" name="q5" id="q5b" value="0">
+                    <label class="form-check-label" for="q5b">Click every email link</label>
+                </div>
+
+                <div class="form-check">
+                    <input type="radio" name="q5" id="q5c" value="0">
+                    <label class="form-check-label" for="q5c">Share passwords with friends</label>
+                </div>
+            </div>
+
+            <div class="text-center">
+                <button type="button" class="btn btn-success btn-lg" onclick="checkQuiz()">Submit Quiz</button>
+            </div>
+        </form>
+        <br>
+        <div id="result" class="alert alert-info text-center" style="display:none;"></div>
+        <div class="navigation">
+            <a href="tips.html">
+                <button type="button">⬅ Previous</button>
+            </a>
+        </div>
+    </div>
+
+<footer>
+    <p>Created for CodeAlpha Cyber Security Internship</p>
+    <p>Keya Dutta</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
